@@ -1,255 +1,342 @@
-trojan://Aimer@167.68.4.199:2053?ed=2560&eh=Sec-WebSocket-Protocol&host=epge.muarua.filegear-sg.me&path=%2F%3Fproxyip%3Dts.hpc.tw&sni=epge.muarua.filegear-sg.me&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20694760
-trojan://eabf1999fefbb7d2@172.67.205.222:2087?alpn=http%2F1.1&ed=2560&eh=Sec-WebSocket-Protocol&fp=ios&host=waysi.waysi6688.workers.dev&path=%2Ftr%2FsMpzOZ0eWEt6jbZ1jjN3BaM7LLoQ&sni=WaYSi.wAYsI6688.WOrkeRS.deV&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20499613
-trojan://LcICDcp%21jD9TFV%24NbH@172.67.150.22:443?path=%2Ftr%2Fpg4wM48V9O859nmqsJg22EOFKN4S570y%3Fed%3D2560&security=tls&alpn=http%2F1.1&insecure=0&host=dl2uf-ivdezilz3e86rk18.hhvt37tjm2xbosql5hxogn-y.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=dl2uF-iVdeZILZ3E86rK18.Hhvt37tjm2XBOsQL5HXogN-Y.woRKERS.dEv#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20306742
-trojan://MiTiVPN@199.232.78.160:443?alpn=http%2F1.1&fp=chrome&host=mitivpn-mitivpn-mitivpn---mitivpn--mitivpn.global.ssl.fastly.net&path=%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2FNLSs---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN&sni=ssl.fastly.com&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20756237
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20735559
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20373586
-trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20170045
-trojan://UX82473651@94.177.131.173:443?security=tls#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20529696
-trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20313758
-trojan://UX82473651@87.121.33.34:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20201669
-trojan://humanity@104.19.229.21:443?path=%2F%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20390023
-trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20820245
-trojan://UX82473651@185.14.47.138:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20721370
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20457790
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20796154
-trojan://ad2ac27a9fa52023755a961d77632f23@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 01
-trojan://UX82473651@94.177.131.173:443?allowInsecure=1&security=tls&sni=logical-kodiak.otter826.click#🇯🇵 Japan | TROJAN | TCP • TLS 01
-trojan://xhl549341@104.18.42.98:443?sni=tro.baiyi.cloudns.org&type=ws&path=%2F%3Fed%3D2560&alpn=h3&fp=chrome#🇺🇸 USA | TROJAN | WS • TLS 01
-trojan://e8aaaf6f97db95a2faa5af0c1566385b@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 02
-trojan://da3c48a15e533f81d5286f6c58e51745@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 03
-trojan://UX82473651@liked-doe.otter826.click:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 01
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 01
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?security=tls&fp=chrome&sni=107.174.218.92#🇺🇸 USA | TROJAN | TCP • TLS 01
-trojan://ab2327f92ff95dd8f8ec190cb0528ee6@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 04
-trojan://c77998f773ec547f3ab3abfe59c7bc68@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 05
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 02
-trojan://76c84031f490a7ecf94f66bee5fa2ad1@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 06
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&allowInsecure=1#🇩🇪 Germany | TROJAN | TCP • TLS 03
-trojan://e6afedbba859fd975268a93ef46359ae@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 07
-trojan://xhl549341@104.18.42.98:443?sni=tro.baiyi.cloudns.org&type=ws#☁️ Cloudflare | TROJAN | WS • TLS 01
-trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&allowInsecure=1#🇯🇵 Japan | TROJAN | TCP • TLS 02
-trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 02
-trojan://xhl549341@172.64.145.158:443?security=tls&sni=tro.baiyi.cloudns.org&alpn=h3&type=ws&host=tro.baiyi.cloudns.org&path=/?ed=2560#🇺🇸 USA | TROJAN | WS • TLS 02
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top&peer=t21.emnode.top&security=tls#🇸🇨 Seychelles | TROJAN | TCP • TLS 01
-trojan://ba07a8af-5544-48ac-ab62-3b6c00a44fa6@157.254.38.210:20004?security=tls&sni=hk.catxstar.com&fp=android&type=tcp&path=/#🏴 Dynamic | TROJAN | TCP • TLS 08
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@base2.enclave-cloud.com:8001?type=tcp&security=reality&sni=static.anmbl.com&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&fp=chrome#🇨🇭 Switzerland | TROJAN | TCP • TLS
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 04
-trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 01
-trojan://b84de87320ca97b4ff862f916cc67eaa@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 09
-trojan://fcee28341b091d3045cca8e1e280316a@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 10
-trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 03
-trojan://UX82473651@87.121.33.206:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 04
-trojan://6aa25635a999d62f49eba40879fbc915@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 11
-trojan://b84de87320ca97b4ff862f916cc67eaa@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 12
-trojan://UX82473651@94.177.131.173:443?security=tls&sni=logical-kodiak.otter826.click&fp=chrome&type=tcp&headerType=none#🇯🇵 Japan | TROJAN | TCP • TLS 03
-trojan://90d4384d3893a8f46c45746e8abf889a@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 13
-trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#🇦🇺 Australia | TROJAN | TCP • TLS 05
-trojan://UX82473651@glad-mallard.otter826.click:443?sni=glad-mallard.otter826.click&mux=1#🇦🇺 Australia | TROJAN | TCP • TLS 06
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&path=/#🇩🇪 Germany | TROJAN | TCP • TLS 05
-trojan://f12507bcc9bbae297ed77b94d9232ae6@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 14
-trojan://cc41caea9689c07168b9e3cb8cc3d7c3@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 15
-trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=#🏴 Dynamic | TROJAN | TCP • TLS 16
-trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 17
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp&headerType=none#🇸🇬 Singapore | TROJAN | TCP • TLS 01
-trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 02
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 02
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top#🇸🇨 Seychelles | TROJAN | TCP • TLS 02
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 06
-trojan://xhl549341@172.64.152.241:443?security=tls&sni=tro.baiyi.cloudns.org&fp=chrome&type=ws&path=%2F#🇺🇸 USA | TROJAN | WS • TLS 03
-trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=glad-mallard.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 07
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top#🏴 Dynamic | TROJAN | TCP • TLS 18
-trojan://fa74fc619c26978ad3585426d06fbde6@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 19
-trojan://ac312a46f833789e1e5c87222ec9949f@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 20
-trojan://UX82473651@87.121.33.113:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 08
-trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 03
-trojan://a74c18e385d4df373ae7871c331cc88b@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 21
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#🇸🇬 Singapore | TROJAN | TCP • TLS 04
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#🇺🇸 USA | TROJAN | WS • TLS 04
-trojan://a157d762252558b15b32075645145251@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 22
-trojan://auto@104.17.128.1:2096?path=%2Fazadnet-5o5.pages.dev%2F%3Fed%3D2560&security=tls&insecure=0&host=azadnet-5o5.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=azadnet-5o5.pages.dev#☁️ Cloudflare | TROJAN | WS • TLS 02
-trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 09
-trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&fp=chrome#🇦🇺 Australia | TROJAN | TCP • TLS 10
-trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls&sni=logical-kodiak.otter826.click&fp=chrome&type=tcp&headerType=none#🇯🇵 Japan | TROJAN | TCP • TLS 04
-trojan://e66417ea965ad6f00c09db996575bed2@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 23
-trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&fp=chrome#🇯🇵 Japan | TROJAN | TCP • TLS 05
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 07
-trojan://UX82473651@87.121.33.34:443?allowInsecure=1&security=tls&sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 11
-trojan://UX82473651@liked-doe.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 12
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 08
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 09
-trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?allowInsecure=1&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 24
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#🇩🇪 Germany | TROJAN | TCP • TLS 10
-trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 06
-trojan://4c1511d220e1437b234fa40571c43810@tyy129.magiclampcloud.com:59443?security=tls&sni=tyy129.magiclampcloud.com&fp=&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 25
-trojan://d7f4b46d9e42ad4a6519bde2ff7ce43c@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 26
-trojan://08340a533092e321470fbe21b3407694@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 27
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?type=tcp&security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 11
-trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 07
-trojan://8560843d8550aa368674c3bf0d4d3ad8@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 28
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 12
-trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#🇸🇬 Singapore | TROJAN | TCP • TLS 05
-trojan://74577e02978f5758d19f276a502b24b5@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 29
-trojan://6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8%3D@31.77.75.78.sslip.io:2087?fp=firefox&pbk=6hEIK6cajbg29_z59ZB6lSm5x_QEtptasuGliBqqHFM&security=reality&sid=01286c23cae74d&sni=31.77.75.78.sslip.io&spx=%2F98ed9109f3076c5&type=tcp#🇵🇱 Poland | TROJAN | TCP • TLS
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#🇩🇪 Germany | TROJAN | TCP • TLS 13
-trojan://2bec9594deabbce4b0030700e6e916f0@ja262.magiclampcloud.cn:59443?allowInsecure=0&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 30
-trojan://UX82473651@87.121.33.206:443?security=tls&sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 13
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#🇫🇮 Finland | TROJAN | TCP • TLS 01
-trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&fp=chrome&security=tls&sni=ul-singapore1.09vpn.com&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 06
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 07
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?sni=hk.catxstar.com&security=tls#🇩🇪 Germany | TROJAN | TCP • TLS 14
-trojan://8ea984e1be9ce8206722eb08924039a2@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 31
-trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp&security=tls#🇯🇵 Japan | TROJAN | TCP • TLS 08
-trojan://cb4f1e6cdad854b8a1e434c596fd40e8@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 32
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&allowInsecure=1&type=tcp&fp=chrome#🇩🇪 Germany | TROJAN | TCP • TLS 15
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?type=tcp&security=tls&sni=hk.catxstar.com&fp=chrome&alpn=h2%2Chttp%2F1.1#🇩🇪 Germany | TROJAN | TCP • TLS 16
-trojan://149e8b06cedeaca58f830b51ec374540@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 33
-trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 14
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#🇸🇨 Seychelles | TROJAN | TCP • TLS 03
-trojan://5f9b5bfbf52c85aeddefdca3abc694b1@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 34
-trojan://UX82473651@185.14.47.138:443?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1#🇭🇰 Hong Kong | TROJAN | TCP • TLS 03
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 17
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?mux=1&allowInsecure=1&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 04
-trojan://ed0ac307c27a5b8cd06c9712949a3b0e@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 35
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&allowInsecure=1#🇸🇬 Singapore | TROJAN | TCP • TLS 08
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&type=tcp&fp=chrome#🇩🇪 Germany | TROJAN | TCP • TLS 18
-trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&allowInsecure=1#🇦🇺 Australia | TROJAN | TCP • TLS 15
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92#🇺🇸 USA | TROJAN | TCP • TLS 02
+trojan://Aimer@167.68.4.199:2053?ed=2560&eh=Sec-WebSocket-Protocol&host=epge.muarua.filegear-sg.me&path=%2F%3Fproxyip%3Dts.hpc.tw&sni=epge.muarua.filegear-sg.me&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20611161
+trojan://MiTiVPN@199.232.78.160:443?alpn=http%2F1.1&fp=chrome&host=mitivpn-mitivpn-mitivpn---mitivpn--mitivpn.global.ssl.fastly.net&path=%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2FNLSs---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN&sni=ssl.fastly.com&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20771547
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20510545
+trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20503448
+trojan://UX82473651@185.14.47.138:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20977454
+trojan://UX82473651@94.177.131.173:443?security=tls#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20347768
+trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20458026
+trojan://LcICDcp%21jD9TFV%24NbH@172.67.150.22:443?path=%2Ftr%2Fpg4wM48V9O859nmqsJg22EOFKN4S570y%3Fed%3D2560&security=tls&alpn=http%2F1.1&insecure=0&host=dl2uf-ivdezilz3e86rk18.hhvt37tjm2xbosql5hxogn-y.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=dl2uF-iVdeZILZ3E86rK18.Hhvt37tjm2XBOsQL5HXogN-Y.woRKERS.dEv#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20731179
+trojan://eabf1999fefbb7d2@172.67.205.222:2087?alpn=http%2F1.1&ed=2560&eh=Sec-WebSocket-Protocol&fp=ios&host=waysi.waysi6688.workers.dev&path=%2Ftr%2FsMpzOZ0eWEt6jbZ1jjN3BaM7LLoQ&sni=WaYSi.wAYsI6688.WOrkeRS.deV&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20947786
+trojan://humanity@104.19.229.21:443?path=%2F%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20905866
+trojan://UX82473651@87.121.33.34:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20696456
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20575943
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20573481
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20652793
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 01
+trojan://254a0b7402009010a3740e084dff6b56@42.51.25.69:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 01
+trojan://UX82473651@87.121.33.206:443?security=tls&sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 01
+trojan://094a90dd5480ed7702597be34aeaacf7@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 02
+trojan://e3e8a7cc-9606-40e1-ad1d-ca059dea4460@104.16.4.44:443?sni=mf-panel-odtkd.s19517200.workers.dev&fp=chrome&type=ws&host=mf-panel-odtkd.s19517200.workers.dev&path=%2Fapi%2Fv1%2Fstream%2Fusa%2Ft%2Fe3e8a7cc-9606-40e1-ad1d-ca059dea4460#☁️ Cloudflare | TROJAN | WS • TLS 01
+trojan://0255972f1b5cc33c6f87fbc561085684@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 03
+trojan://21fe8584f34486531ca5c3583775f80f@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 04
+trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 05
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?type=tcp&security=tls&sni=hk.catxstar.com&fp=chrome&alpn=h2%2Chttp%2F1.1#🇩🇪 Germany | TROJAN | TCP • TLS 02
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=raw#🇩🇪 Germany | TROJAN | RAW • TLS
+trojan://UX82473651@94.177.131.173:443?security=tls&sni=logical-kodiak.otter826.click&fp=chrome&type=tcp&headerType=none#🇯🇵 Japan | TROJAN | TCP • TLS 01
+trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 02
+trojan://da3c48a15e533f81d5286f6c58e51745@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 06
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#🇫🇮 Finland | TROJAN | TCP • TLS 01
+trojan://da5051376e910e2b7c371ef039ab6a28@ja262.magiclampcloud.cn:59443?security=tls&sni=ja262.magiclampcloud.cn&fp=&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 07
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 03
+trojan://b6fde90b3a0080e7547099633e8d4a32@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 08
+trojan://970cff306f67f10cb3aa6cad2f73c2e2@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 09
+trojan://UX82473651@94.177.131.173:443?fp=chrome&security=tls&sni=logical-kodiak.otter826.click&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 02
+trojan://53b0c468a3ef95de5ec22f517072bdcd@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 10
+trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&fp=chrome#🇦🇺 Australia | TROJAN | TCP • TLS 03
+trojan://ad2ac27a9fa52023755a961d77632f23@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 11
+trojan://3e3a24469a836233ed552b320c50b4d7@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 12
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&allowInsecure=1&type=tcp&fp=chrome#🇩🇪 Germany | TROJAN | TCP • TLS 04
+trojan://c300410095914c66daa846d8a5c92747@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 13
+trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&allowInsecure=1#🇦🇺 Australia | TROJAN | TCP • TLS 04
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&insecure=1&allowInsecure=1&type=tcp&headerType=none#🇸🇬 Singapore | TROJAN | TCP • TLS 01
+trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&fp=chrome&security=tls&sni=ul-singapore1.09vpn.com&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 02
+trojan://UX82473651@87.121.33.206:443?allowInsecure=1&security=tls&sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 05
+trojan://c4bfc2e7209ffa8b5ee012a1b0a8116b@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 14
+trojan://L0byqmYXEj5dum9t2tugv9ywaeNacpgP@31.58.213.170:443?security=reality&sni=flowers.cxhub.su&fp=firefox&pbk=2D5iZNQB9JBsikTs63iajJyYANingTRyxaBGADJgLX4&sid=895df44d08993cc4&type=tcp#🇳🇱 Netherlands | TROJAN | TCP • TLS 01
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 01
+trojan://79489481b50562b988bf599736c8b0f9@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 15
+trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#🇦🇺 Australia | TROJAN | TCP • TLS 06
+trojan://7141b5f0592f2e7f459ea2e8cfcd8a84@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 16
+trojan://3a18d2d9d4caa3b86b241bbd37c90a40@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 17
+trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 07
+trojan://ac4d690c48661daaceb616b04007e2b5@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 18
+trojan://cd15fc4b277f0a8a251e174c3e387dbc@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 19
+trojan://UX82473651@liked-doe.otter826.click:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 08
+trojan://2fa9fbc5087f5905380fcac2479e2156@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 20
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&type=tcp&fp=chrome#🇩🇪 Germany | TROJAN | TCP • TLS 05
+trojan://UX82473651@logical-kodiak.otter826.click:443?mux=1&allowInsecure=1&sni=logical-kodiak.otter826.click#🇯🇵 Japan | TROJAN | TCP • TLS 03
+trojan://396b684da7e944a8f439669e24e8afed@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 21
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 06
+trojan://UX82473651@inviting-serval.otter826.click:443?sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 09
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&path=%2F&security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 07
+trojan://6f4b67c2bcc27761d176e830f9a1e92b@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 22
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#🇩🇪 Germany | TROJAN | TCP • TLS 08
+trojan://f53d2b849a03b2e06fd1c1a04968aff6@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 23
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 09
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&host=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 10
+trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 10
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=raw#🇸🇬 Singapore | TROJAN | RAW • TLS
+trojan://UX82473651@liked-doe.otter826.click:443?fp=chrome&security=tls&sni=liked-doe.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 11
+trojan://1ad0aff9c95a0ee59d12b0e2bc905ff4@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 24
+trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&fp=chrome#🇦🇺 Australia | TROJAN | TCP • TLS 12
+trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 13
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 11
+trojan://73a21f82e484bc746b7b3e8b742622e1@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 25
+trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&type=tcp&fp=chrome#🇦🇺 Australia | TROJAN | TCP • TLS 14
+trojan://64ec9c307e484b45867d8678d4be2180@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 26
+trojan://e6a5cbbde3aae828e180b1fb4026841a@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 27
+trojan://e9432eaf9d5269025086d1c0375855ea@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 28
+trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&fp=chrome#🇯🇵 Japan | TROJAN | TCP • TLS 04
+trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=%2F2fc2ec03a65d451dffa4592d68c43a29%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&alpn=http%2F1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#🇵🇱 Poland | TROJAN | WS • TLS 01
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&type=tcp&fp=chrome#🇩🇪 Germany | TROJAN | TCP • TLS 12
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?type=tcp&security=tls#🇺🇸 USA | TROJAN | TCP • TLS 02
+trojan://UX82473651@inviting-serval.otter826.click:443?fp=chrome&security=tls&sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 15
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?sni=t29.emnode.top&peer=t29.emnode.top&security=tls#🇸🇨 Seychelles | TROJAN | TCP • TLS 01
+trojan://UX82473651@185.14.47.138:443?allowInsecure=1&security=tls&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 01
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?sni=t29.emnode.top&type=raw#🇸🇨 Seychelles | TROJAN | RAW • TLS
+trojan://ed0ac307c27a5b8cd06c9712949a3b0e@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 29
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 13
+trojan://c77998f773ec547f3ab3abfe59c7bc68@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 30
+trojan://fa33e21c919eae07cb838f3fa28c8608@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 31
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 03
+trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#🇵🇱 Poland | TROJAN | WS • TLS 02
+trojan://a157d762252558b15b32075645145251@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 32
+trojan://UX82473651@glad-mallard.otter826.click:443?sni=glad-mallard.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 16
+trojan://a1cc1219f15873f5cf89c921e3f32347@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 33
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?allowInsecure=0&security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 14
+trojan://ed0ac307c27a5b8cd06c9712949a3b0e@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 34
+trojan://UX82473651@87.121.33.206:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 17
+trojan://493b3d1b5d6a298a32eea1935463dc4d@tyy129.magiclampcloud.com:59443?allowInsecure=1&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 35
+trojan://UX82473651@185.14.47.138:443/?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1#🇭🇰 Hong Kong | TROJAN | TCP • TLS 02
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=t21.emnode.top#🇸🇨 Seychelles | TROJAN | TCP • TLS 02
+trojan://d453daeb7e9b5fb9cad882763bd71d85@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 36
+trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&allowInsecure=1#🇦🇺 Australia | TROJAN | TCP • TLS 18
+trojan://2fa9fbc5087f5905380fcac2479e2156@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 37
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com#🇸🇬 Singapore | TROJAN | TCP • TLS 04
+trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 19
+trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 05
+trojan://43deb843e3f5da502d0b394995fc42d2@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 38
+trojan://a1cc1219f15873f5cf89c921e3f32347@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 39
+trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 40
+trojan://UX82473651@87.121.33.34:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 20
+trojan://828b96278358962c945c18913e3ce5b7@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 41
+trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 05
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 15
+trojan://fa33e21c919eae07cb838f3fa28c8608@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 42
+trojan://6eef2727659a8135ac79419c64aa2f87@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 43
+trojan://UX82473651@94.177.131.173:443?allowInsecure=1&security=tls&sni=logical-kodiak.otter826.click#🇯🇵 Japan | TROJAN | TCP • TLS 06
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 07
+trojan://8560843d8550aa368674c3bf0d4d3ad8@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 44
+trojan://53b0c468a3ef95de5ec22f517072bdcd@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 45
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#🇸🇨 Seychelles | TROJAN | TCP • TLS 03
+trojan://aaa76da163060a6ec526445c2d7a2ac0@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 46
+trojan://ffaac02033b3fd3458f2aec9386da59b@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 47
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 16
+trojan://UX82473651@87.121.33.113:443?fp=chrome&security=tls&sni=glad-mallard.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 21
+trojan://6fac6920d85a061cc5bb88ea80e6a703@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 48
+trojan://UX82473651@liked-doe.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 22
+trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&sni=ul-singapore1.09vpn.com&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 06
+trojan://433eeaa26c6cfb611ac76aa154368ed1@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 49
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 03
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#🇫🇮 Finland | TROJAN | TCP • TLS 02
+trojan://bdbc9026183061770d64c6db2eab4ac7@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 50
+trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 51
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 17
+trojan://UX82473651@94.177.131.173:443?security=tls&sni=logical-kodiak.otter826.click#🇯🇵 Japan | TROJAN | TCP • TLS 08
+trojan://da512fa7c70172080e013faff8ee9ac4@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 52
+trojan://002023c45d18bca3eba2757bb683309a@42.51.25.69:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 53
+trojan://ee633fac24a4a265077aa7290e3d29d0@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 54
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&path=/trojan-cf&Host=proxy.csctvawtfagent.com#🇺🇸 USA | TROJAN | WS • TLS 01
+trojan://95f5d289f92dd5f510ded14378a0675c@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 55
+trojan://d66e65fd90c2be0f94fa27adc0e5e088@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 56
+trojan://b4d7471e8bf6508a55dae8b38ba1a625@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 57
+trojan://90d4384d3893a8f46c45746e8abf889a@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 58
+trojan://53141abd01b6a4bb4511bd81097c0b8f@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 59
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#🇩🇪 Germany | TROJAN | TCP • TLS 18
+trojan://e66417ea965ad6f00c09db996575bed2@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 60
+trojan://3083d270c621275837d5f509c0337c22@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 61
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?fp=chrome&security=tls&sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 03
+trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us01.node.qixi.best:443?type=ws&path=%2Fdownload&host=us01.node.qixi.best&security=tls&sni=us01.node.qixi.best&fp=firefox#🇺🇸 USA | TROJAN | WS • TLS 02
+trojan://057c3dd2a74c74d1c71d63c098924d3d@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 62
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#🇫🇮 Finland | TROJAN | TCP • TLS 03
+trojan://bb611501dbb9aea577fd803fe11e945d@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 63
+trojan://1a4dbf8b75346468b85c8d7f70c0cc75@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 64
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#🏴 Dynamic | TROJAN | TCP • TLS 65
+trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 09
+trojan://UX82473651@87.121.33.113:443?allowInsecure=1&security=tls&sni=glad-mallard.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 23
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=firefox&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#🇫🇮 Finland | TROJAN | TCP • TLS 04
+trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#🇸🇬 Singapore | TROJAN | TCP • TLS 07
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 19
-trojan://3520ebcc604f430b1abb25129b92ad03@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 36
-trojan://95f5d289f92dd5f510ded14378a0675c@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 37
-trojan://UX82473651@87.121.33.34:443?security=tls&sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 16
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?allowInsecure=1&sni=proxy.csctvawtfagent.com&type=ws&host=proxy.csctvawtfagent.com&path=/trojan-cf#🇺🇸 USA | TROJAN | WS • TLS 05
-trojan://xhl549341@cf.090227.xyz:443?sni=tro.baiyi.cloudns.org&type=ws#🇺🇸 USA | TROJAN | WS • TLS 06
-trojan://e1cb7ebf88a4b935a9ccc5378660ecc2@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 38
-trojan://d518716100e9e02b425f760d9219844e@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 39
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp&security=tls#🇺🇸 USA | TROJAN | TCP • TLS 03
-trojan://7a5054478a34abfa1ca881874d3c5f62@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 40
-trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d3.catcat321.com:20077?type=raw&security=tls&sni=hk.catxstar.com&alpn=http/1.1&fp=chrome&headertype=none#🏴 Dynamic | TROJAN | RAW • TLS
-trojan://a82ce33cc050105e4908654c8878d45f@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 41
-trojan://UX82473651@glad-mallard.otter826.click:443?sni=glad-mallard.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 17
-trojan://3493ff930d879b214732f71d449538d6@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 42
-trojan://6edc9363c16bb2f7861bc1ab96edd69f@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 43
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 20
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 21
-trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 18
-trojan://UX82473651@inviting-serval.otter826.click:443?sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 19
-trojan://f53d2b849a03b2e06fd1c1a04968aff6@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 44
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#🇩🇪 Germany | TROJAN | TCP • TLS 22
-trojan://2fa9fbc5087f5905380fcac2479e2156@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 45
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=firefox&sni=t21.emnode.top#🇸🇨 Seychelles | TROJAN | TCP • TLS 04
-trojan://e66417ea965ad6f00c09db996575bed2@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 46
-trojan://UX82473651@185.14.47.138:443?allowInsecure=1&security=tls&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 05
-trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&fp=chrome#🇦🇺 Australia | TROJAN | TCP • TLS 20
-trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&allowInsecure=1#🇦🇺 Australia | TROJAN | TCP • TLS 21
-trojan://xhl549341@104.18.42.98:443?alpn=h3&host=tro.baiyi.cloudns.org&path=%2F%3Fed%3D2560&security=tls&sni=tro.baiyi.cloudns.org&type=ws&fp=chrome#🇺🇸 USA | TROJAN | WS • TLS 07
-trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 22
-trojan://UX82473651@liked-doe.otter826.click:443?type=tcp&security=tls&fp=chrome&sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 23
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 23
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top&type=tcp#🇸🇨 Seychelles | TROJAN | TCP • TLS 05
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 24
-trojan://UX82473651@94.177.131.173:443?security=tls&sni=logical-kodiak.otter826.click#🇯🇵 Japan | TROJAN | TCP • TLS 09
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?allowInsecure=1&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 04
-trojan://3083d270c621275837d5f509c0337c22@ja304.magiclampcloud.cn:59443?allowInsecure=0&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 47
-trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?allowInsecure=0&sni=ganniniang-hahaha.pages.dev&type=ws&path=%2F&host=ganniniang-hahaha.pages.dev#☁️ Cloudflare | TROJAN | WS • TLS 03
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 05
-trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&type=tcp&security=tls&fp=chrome&sni=ul-singapore1.09vpn.com&host=?telegram---planb_net---planb_net---planb_net---planb_net#🇸🇬 Singapore | TROJAN | TCP • TLS 09
-trojan://xhl549341@172.64.144.82:443?security=tls&sni=tro.baiyi.cloudns.org&fp=chrome&type=ws&path=%2F#🇺🇸 USA | TROJAN | WS • TLS 08
-trojan://c89b4be208a7edb8edca2c3e847a5e3a@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 48
+trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=#🏴 Dynamic | TROJAN | TCP • TLS 66
+trojan://d306137cdbd55eac0d79ca7d1e3904a4@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 67
+trojan://dc8487a54e41ae2a680b14ab235a30a2@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 68
 trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click&peer=liked-doe.otter826.click&security=tls#🇦🇺 Australia | TROJAN | TCP • TLS 24
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 25
-trojan://433eeaa26c6cfb611ac76aa154368ed1@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 49
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 06
-trojan://UX82473651@inviting-serval.otter826.click:443?type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 25
-trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?security=tls&type=ws&host=proxy.csctvawtfagent.com&path=/trojan-cf&sni=proxy.csctvawtfagent.com&alpn=http/1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:TLS_AES_128_GCM_SHA256:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384:TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256:TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=#🇺🇸 USA | TROJAN | WS • TLS 09
-trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 10
-trojan://UX82473651@inviting-serval.otter826.click:443?type=tcp&security=tls&fp=chrome&sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 26
-trojan://254a0b7402009010a3740e084dff6b56@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 50
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 26
-trojan://xhl549341@104.18.43.174:443?type=ws&security=tls&fp=chrome&sni=tro.baiyi.cloudns.org&alpn=h3#🇺🇸 USA | TROJAN | WS • TLS 10
-trojan://UX82473651@inviting-serval.otter826.click:443?sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 27
-trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=logical-kodiak.otter826.click#🇯🇵 Japan | TROJAN | TCP • TLS 11
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?type=tcp&security=reality&sni=static.anmbl.com&fp=firefox&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6#🇫🇮 Finland | TROJAN | TCP • TLS 02
-trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&sni=ul-singapore1.09vpn.com&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 10
-trojan://8a6691810c87dd1c7ac2ac7103c334d9@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 51
-trojan://UX82473651@glad-mallard.otter826.click:443?sni=glad-mallard.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 28
-trojan://c9d003ce58bcafecd687cd88256ce2ff@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 52
-trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#🇯🇵 Japan | TROJAN | TCP • TLS 12
-trojan://xhl549341@172.67.172.155:443?sni=tro.baiyi.cloudns.org&type=ws&fp=chrome&alpn=h3#🇺🇸 USA | TROJAN | WS • TLS 11
-trojan://1e42a6ea0530691ddac99b9255ca6368@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 53
-trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?alpn=http%2F1.1&cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%0A++%22tcp%22%3A+%5B%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%22tlshello%22%2C+%22lengths%22%3A+%5B%220%22%2C+%22104%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%220%22%5D%2C+%22maxSplit%22%3A+%220%22%7D%7D%2C%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%221-1%22%2C+%22lengths%22%3A+%5B%22114%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%221%22%5D%2C+%22maxSplit%22%3A+%2211%22%7D%7D%0A++%5D%0A%7D&fp=unsafe&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#🇺🇸 USA | TROJAN | WS • TLS 12
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 20
+trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 25
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 10
+trojan://UX82473651@logical-kodiak.otter826.click:443?fp=chrome&security=tls&sni=logical-kodiak.otter826.click&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 11
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=logical-kodiak.otter826.click#🇯🇵 Japan | TROJAN | TCP • TLS 12
+trojan://7834a6df93542db17c9a6be4e27d6059@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 69
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 70
+trojan://607b0b8b84b34c30d28be76fd6be439d@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 71
+trojan://fcee28341b091d3045cca8e1e280316a@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 72
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&path=/#🇩🇪 Germany | TROJAN | TCP • TLS 21
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 04
+trojan://fb334d27c52a3bed052f7c14bdc18963@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 73
+trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.19.173.68:443?type=ws&security=tls&path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&sni=azadnet-5vk.pages.dev&fp=chrome#☁️ Cloudflare | TROJAN | WS • TLS 02
+trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#🇯🇵 Japan | TROJAN | TCP • TLS 13
+trojan://4c1511d220e1437b234fa40571c43810@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 74
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 22
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#🇯🇵 Japan | TROJAN | TCP • TLS 14
+trojan://139ba1c7177aff4dac1d13767230a1a2@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 75
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 23
+trojan://0f3a49a77c569bc5cb7e272777ff4b4d@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 76
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?sni=peaceful-lamprey.otter826.click&peer=peaceful-lamprey.otter826.click&security=tls#🇭🇰 Hong Kong | TROJAN | TCP • TLS 05
+trojan://n575Yxm_M3WM12JSn_58LydtcTv8Nh-8@s3.enclave-cloud.com:443?type=tcp&security=reality&sni=s3.enclave-cloud.com&pbk=m75Rlan_3h-vOvoqPdY6_BlPQJiD9NKbd_z45y8x-T4&sid=43dcff53849b81e6&fp=firefox#🇺🇸 USA | TROJAN | TCP • TLS 04
+trojan://UX82473651@glad-mallard.otter826.click:443?fp=chrome&security=tls&sni=glad-mallard.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 26
+trojan://d7f4b46d9e42ad4a6519bde2ff7ce43c@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 77
+trojan://3493ff930d879b214732f71d449538d6@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 78
+trojan://DyxOlYWfEYVf@193.8.139.22:443?sni=sb24.ir&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 79
+trojan://73a21f82e484bc746b7b3e8b742622e1@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 80
+trojan://1a4dbf8b75346468b85c8d7f70c0cc75@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 81
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=firefox&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#🇫🇮 Finland | TROJAN | TCP • TLS 05
+trojan://002023c45d18bca3eba2757bb683309a@42.51.25.69:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 82
+trojan://1268e67e8d569099e8abb463d08fe0e4@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 83
+trojan://7141b5f0592f2e7f459ea2e8cfcd8a84@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 84
+trojan://bdbc9026183061770d64c6db2eab4ac7@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 85
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&security=tls&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 06
+trojan://5abea49277813a05e58f337a5afa1f31@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 86
+trojan://b6fde90b3a0080e7547099633e8d4a32@tyy129.magiclampcloud.com:59443?security=tls&sni=tyy129.magiclampcloud.com&fp=&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 87
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?mux=1&allowInsecure=1&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 07
+trojan://n575Yxm_M3WM12JSn_58LydtcTv8Nh-8@31.58.234.110:443?type=tcp&security=reality&sni=s3.enclave-cloud.com&fp=firefox&pbk=m75Rlan_3h-vOvoqPdY6_BlPQJiD9NKbd_z45y8x-T4&sid=43dcff53849b81e6#🇺🇸 USA | TROJAN | TCP • TLS 05
+trojan://UX82473651@185.14.47.138:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 08
+trojan://UX82473651@liked-doe.otter826.click:443?type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 27
+trojan://13e6b9f9497485cdedfdc59328e6a8ad@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 88
+trojan://ffaac02033b3fd3458f2aec9386da59b@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 89
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp&headerType=none&path=%2f#🇸🇬 Singapore | TROJAN | TCP • TLS 08
+trojan://ac312a46f833789e1e5c87222ec9949f@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 90
+trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 28
 trojan://UX82473651@87.121.33.113:443?security=tls&sni=glad-mallard.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 29
-trojan://UX82473651@logical-kodiak.otter826.click:443?mux=1&allowInsecure=1&sni=logical-kodiak.otter826.click#🇯🇵 Japan | TROJAN | TCP • TLS 13
-trojan://DyxOlYWfEYVf@193.8.139.22:443?sni=sb24.ir&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 54
-trojan://UX82473651@87.121.33.34:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 30
-trojan://UX82473651@liked-doe.otter826.click:443?type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 31
-trojan://xhl549341@172.64.145.158:443?sni=tro.baiyi.cloudns.org&type=ws#🇺🇸 USA | TROJAN | WS • TLS 13
-trojan://b6fde90b3a0080e7547099633e8d4a32@tyy129.magiclampcloud.com:59443?security=tls&sni=tyy129.magiclampcloud.com&fp=&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 55
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=firefox&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#🇫🇮 Finland | TROJAN | TCP • TLS 03
-trojan://UX82473651@logical-kodiak.otter826.click:443?sni=logical-kodiak.otter826.click&peer=logical-kodiak.otter826.click&security=tls#🇯🇵 Japan | TROJAN | TCP • TLS 14
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com#🇸🇬 Singapore | TROJAN | TCP • TLS 11
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#🇩🇪 Germany | TROJAN | TCP • TLS 27
-trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443/?type=ws&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&allowInsecure=1#🇺🇸 USA | TROJAN | WS • TLS 14
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&path=/trojan-cf&Host=proxy.csctvawtfagent.com#🇺🇸 USA | TROJAN | WS • TLS 15
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&allowInsecure=1&type=tcp&fp=chrome#🇩🇪 Germany | TROJAN | TCP • TLS 28
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 29
-trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 06
-trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 07
-trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?security=tls&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&sni=proxy.csctvawtfagent.com&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D#🇺🇸 USA | TROJAN | WS • TLS 16
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 30
-trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@www.digitalocean.com:443?path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&sni=azadnet-5vk.pages.dev&type=ws#☁️ Cloudflare | TROJAN | WS • TLS 04
-trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp&fp=chrome#🇦🇺 Australia | TROJAN | TCP • TLS 32
-trojan://c9d003ce58bcafecd687cd88256ce2ff@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 56
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 31
-trojan://002023c45d18bca3eba2757bb683309a@42.51.25.69:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 57
-trojan://ce0c3a409dd52a7fcefeb25dc7e32d5f@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 58
-trojan://e6a5cbbde3aae828e180b1fb4026841a@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 59
-trojan://139ba1c7177aff4dac1d13767230a1a2@tyy129.magiclampcloud.com:59443?allowInsecure=0&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 60
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top&type=tcp&fp=chrome#🇸🇨 Seychelles | TROJAN | TCP • TLS 06
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 32
-trojan://e9432eaf9d5269025086d1c0375855ea@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 61
-trojan://1a4dbf8b75346468b85c8d7f70c0cc75@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 62
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#🇸🇬 Singapore | TROJAN | TCP • TLS 12
-trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&type=tcp&fp=chrome#🇦🇺 Australia | TROJAN | TCP • TLS 33
-trojan://2bfc5fda7fbccde82d6fada1465d131c@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 63
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&insecure=1&allowInsecure=1&type=tcp&headerType=none#🇸🇬 Singapore | TROJAN | TCP • TLS 13
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&security=tls&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 08
-trojan://e5a3fe75c38be1dc79af933221d2d86a@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 64
-trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 34
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&type=tcp&fp=chrome#🇩🇪 Germany | TROJAN | TCP • TLS 33
-trojan://f04de0d9d524231179110ce2f2556fae@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 65
+trojan://L0byqmYXEj5dum9t2tugv9ywaeNacpgP@flowers.cxhub.su:443?type=tcp&security=reality&sni=flowers.cxhub.su&pbk=2D5iZNQB9JBsikTs63iajJyYANingTRyxaBGADJgLX4&sid=895df44d08993cc4&fp=firefox#🇳🇱 Netherlands | TROJAN | TCP • TLS 02
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 24
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top#🇸🇨 Seychelles | TROJAN | TCP • TLS 04
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 25
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#🇸🇬 Singapore | TROJAN | TCP • TLS 09
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?security=tls&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&sni=proxy.csctvawtfagent.com&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D#🇺🇸 USA | TROJAN | WS • TLS 03
+trojan://dd135b010b5f8ec7ba4c4cc5a35f0efb@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 91
+trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 09
+trojan://UX82473651@inviting-serval.otter826.click:443?type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 30
+trojan://e9432eaf9d5269025086d1c0375855ea@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 92
+trojan://881340284b2ba5737f5f892a846c2940@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 93
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 26
+trojan://08340a533092e321470fbe21b3407694@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 94
+trojan://UX82473651@87.121.33.34:443?allowInsecure=1&security=tls&sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 31
+trojan://7834a6df93542db17c9a6be4e27d6059@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 95
+trojan://e4d87574ab542fe6a834625782d4b89e@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 96
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 10
+trojan://6aa25635a999d62f49eba40879fbc915@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 97
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 11
+trojan://21f23a6ab64758d06316c8184eb6344d@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 98
+trojan://970cff306f67f10cb3aa6cad2f73c2e2@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 99
+trojan://3520ebcc604f430b1abb25129b92ad03@171.15.37.203:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 100
 trojan://UX82473651@94.177.131.173:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 15
-trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#🇯🇵 Japan | TROJAN | TCP • TLS 16
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=t21.emnode.top#🇸🇨 Seychelles | TROJAN | TCP • TLS 07
-trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&type=tcp&fp=chrome#🇦🇺 Australia | TROJAN | TCP • TLS 35
-trojan://da5051376e910e2b7c371ef039ab6a28@ja262.magiclampcloud.cn:59443?security=tls&sni=ja262.magiclampcloud.cn&fp=&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 66
-trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&allowInsecure=1#🇦🇺 Australia | TROJAN | TCP • TLS 36
-trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 37
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 09
-trojan://571eebbdb044bdd90d8773babf048844@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 67
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&path=/#🇩🇪 Germany | TROJAN | TCP • TLS 34
-trojan://fa74fc619c26978ad3585426d06fbde6@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 68
-trojan://d9c8aa383174c25132e0df201ffab4e3@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 69
-trojan://a6667237f0272b408e55cec8c3ebde8e@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 70
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?sni=peaceful-lamprey.otter826.click&peer=peaceful-lamprey.otter826.click&security=tls#🇭🇰 Hong Kong | TROJAN | TCP • TLS 10
-trojan://3e3a24469a836233ed552b320c50b4d7@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 71
-trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 17
-trojan://UX82473651@185.14.47.138:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 11
-trojan://UX82473651@87.121.33.206:443?fp=chrome&security=tls&sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 38
-trojan://UX82473651@87.121.33.206:443?allowInsecure=1&security=tls&sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 39
-trojan://UX82473651@185.14.47.138:443/?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1#🇭🇰 Hong Kong | TROJAN | TCP • TLS 12
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 35
-trojan://b4d7471e8bf6508a55dae8b38ba1a625@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 72
-trojan://275edc5ad2872c5f40a15de8a9e95416@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 73
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&allowInsecure=1#🇩🇪 Germany | TROJAN | TCP • TLS 27
+trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&allowInsecure=1#🇦🇺 Australia | TROJAN | TCP • TLS 32
+trojan://e1cb7ebf88a4b935a9ccc5378660ecc2@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 101
+trojan://e4d87574ab542fe6a834625782d4b89e@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 102
+trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 12
+trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&type=tcp&fp=chrome#🇦🇺 Australia | TROJAN | TCP • TLS 33
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#🇺🇸 USA | TROJAN | WS • TLS 04
+trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 13
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 28
+trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 14
+trojan://7547490bb96d371033b58baf91772254@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 103
+trojan://1ad0aff9c95a0ee59d12b0e2bc905ff4@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 104
+trojan://d9c8aa383174c25132e0df201ffab4e3@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 105
+trojan://881ff9e8588eaf4a7dd8352005921fa5@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 106
+trojan://e5a3fe75c38be1dc79af933221d2d86a@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 107
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?sni=hk.catxstar.com&type=tcp&fp=chrome#🇩🇪 Germany | TROJAN | TCP • TLS 29
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 30
+trojan://L0byqmYXEj5dum9t2tugv9ywaeNacpgP@31.58.213.170:443?security=reality&sni=flowers.cxhub.su&fp=firefox&pbk=2D5iZNQB9JBsikTs63iajJyYANingTRyxaBGADJgLX4&sid=895df44d08993cc4#🇳🇱 Netherlands | TROJAN | TCP • TLS 03
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 31
+trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 34
+trojan://2ce88088024f525d77c2bda96e81d737@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 108
+trojan://2ddeb5f43bbb897b13db728b2dfbef92@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 109
+trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&type=tcp&security=tls&fp=chrome&sni=ul-singapore1.09vpn.com&host=?telegram---planb_net---planb_net---planb_net---planb_net#🇸🇬 Singapore | TROJAN | TCP • TLS 10
+trojan://UX82473651@87.121.33.34:443?fp=chrome&security=tls&sni=liked-doe.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 35
+trojan://e05cbe848f32b3b9d1224ddacaa3c51d@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 110
+trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 36
+trojan://UX82473651@87.121.33.34:443?security=tls&sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 37
+trojan://UX82473651@logical-kodiak.otter826.click:443?sni=logical-kodiak.otter826.click&peer=logical-kodiak.otter826.click&security=tls#🇯🇵 Japan | TROJAN | TCP • TLS 16
+trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us02.node.qixi.best:443?type=ws&path=%2Fdownload&host=us02.node.qixi.best&security=tls&sni=us02.node.qixi.best&fp=firefox#🇺🇸 USA | TROJAN | WS • TLS 05
+trojan://b3dc9daaf39804635c99dc0a296926b4@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 111
+trojan://c9d003ce58bcafecd687cd88256ce2ff@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 112
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?mux=1&allowInsecure=1&sni=peaceful-lamprey.otter826.click#🇭🇰 Hong Kong | TROJAN | TCP • TLS 15
+trojan://49aebff08369239f0adc7c8512c995ec@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 113
+trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@www.digitalocean.com:443?path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&sni=azadnet-5vk.pages.dev&type=ws#☁️ Cloudflare | TROJAN | WS • TLS 03
+trojan://21fe8584f34486531ca5c3583775f80f@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 114
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#🇸🇬 Singapore | TROJAN | TCP • TLS 11
+trojan://c9e7641fa78aebca32be5f8da87a79ec@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 115
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?alpn=http%2F1.1&cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%0A++%22tcp%22%3A+%5B%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%22tlshello%22%2C+%22lengths%22%3A+%5B%220%22%2C+%22104%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%220%22%5D%2C+%22maxSplit%22%3A+%220%22%7D%7D%2C%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%221-1%22%2C+%22lengths%22%3A+%5B%22114%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%221%22%5D%2C+%22maxSplit%22%3A+%2211%22%7D%7D%0A++%5D%0A%7D&fp=unsafe&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#🇺🇸 USA | TROJAN | WS • TLS 06
+trojan://81f683c3f594588c69c9494526a57f3d@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 116
+trojan://2bfc5fda7fbccde82d6fada1465d131c@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 117
+trojan://2bec9594deabbce4b0030700e6e916f0@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 118
+trojan://c89b4be208a7edb8edca2c3e847a5e3a@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 119
+trojan://fcee28341b091d3045cca8e1e280316a@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 120
+trojan://4c1511d220e1437b234fa40571c43810@tyy129.magiclampcloud.com:59443?security=tls&sni=tyy129.magiclampcloud.com&fp=&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 121
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?fp=chrome&host=%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 32
+trojan://cc41caea9689c07168b9e3cb8cc3d7c3@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 122
+trojan://7141b5f0592f2e7f459ea2e8cfcd8a84@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 123
+trojan://8560843d8550aa368674c3bf0d4d3ad8@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 124
+trojan://9f08b5c59e0e0f5235d111cab8a3fe1b@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 125
+trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=glad-mallard.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 38
+trojan://UX82473651@87.121.33.206:443?fp=chrome&security=tls&sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 39
+trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443/?type=ws&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&allowInsecure=1#🇺🇸 USA | TROJAN | WS • TLS 07
+trojan://0892f6ae870db484a45a82524b45903d@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 126
 trojan://UX82473651@87.121.33.113:443/?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#🇦🇺 Australia | TROJAN | TCP • TLS 40
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?allowInsecure=0&security=tls&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 36
-trojan://fa33e21c919eae07cb838f3fa28c8608@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 74
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 13
-trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?host=ganniniang-hahaha.pages.dev&path=/&sni=ganniniang-hahaha.pages.dev&type=ws#☁️ Cloudflare | TROJAN | WS • TLS 05
-trojan://8560843d8550aa368674c3bf0d4d3ad8@ja262.magiclampcloud.cn:59443?allowInsecure=0&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 75
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 37
-trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 41
-trojan://43deb843e3f5da502d0b394995fc42d2@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 76
-trojan://UX82473651@87.121.33.113:443?allowInsecure=1&security=tls&sni=glad-mallard.otter826.click#🇦🇺 Australia | TROJAN | TCP • TLS 42
-trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 14
-trojan://14bac0e43c849123ccb0fd0690f24316@118.253.167.243:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 77
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp&headerType=none#🇸🇬 Singapore | TROJAN | TCP • TLS 12
+trojan://auto@104.17.128.1:2096?path=%2Fazadnet-5o5.pages.dev%2F%3Fed%3D2560&security=tls&insecure=0&host=azadnet-5o5.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=azadnet-5o5.pages.dev#☁️ Cloudflare | TROJAN | WS • TLS 04
+trojan://1ad0aff9c95a0ee59d12b0e2bc905ff4@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 127
+trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 41
+trojan://ba07a8af-5544-48ac-ab62-3b6c00a44fa6@217.217.222.230:20004?security=tls&sni=hk.catxstar.com&fp=android&type=tcp&path=/#🏴 Dynamic | TROJAN | TCP • TLS 128
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92#🇺🇸 USA | TROJAN | TCP • TLS 06
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 33
+trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?allowInsecure=1&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 129
+trojan://08340a533092e321470fbe21b3407694@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 130
+trojan://ec9eae88bafe1b2e84f2fcd0d646c976@ja262.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 131
+trojan://da5051376e910e2b7c371ef039ab6a28@ja262.magiclampcloud.cn:59443?allowInsecure=1&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 132
+trojan://5cbfc58f2ca9478a08c96ad942513920@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 133
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?security=tls&fp=chrome&sni=107.174.218.92#🇺🇸 USA | TROJAN | TCP • TLS 07
+trojan://299954a05eabaed82063bdff0ff4cae2@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 134
+trojan://6f4b67c2bcc27761d176e830f9a1e92b@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 135
+trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&allowInsecure=1#🇯🇵 Japan | TROJAN | TCP • TLS 17
+trojan://74bd27bf0a1968d15e8a020666472b47@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 136
+trojan://14bac0e43c849123ccb0fd0690f24316@118.253.167.243:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 137
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?allowInsecure=1&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 08
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 34
+trojan://ce0c3a409dd52a7fcefeb25dc7e32d5f@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 138
+trojan://UX82473651@inviting-serval.otter826.click:443?sni=inviting-serval.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 42
+trojan://149e8b06cedeaca58f830b51ec374540@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 139
+trojan://ec9eae88bafe1b2e84f2fcd0d646c976@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 140
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?security=tls&sni=hk.catxstar.com&type=tcp#🇩🇪 Germany | TROJAN | TCP • TLS 35
+trojan://UX82473651@logical-kodiak.otter826.click:443?sni=logical-kodiak.otter826.click&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 18
+trojan://7834a6df93542db17c9a6be4e27d6059@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 141
+trojan://1268e67e8d569099e8abb463d08fe0e4@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 142
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#🇺🇸 USA | TROJAN | WS • TLS 08
+trojan://e9432eaf9d5269025086d1c0375855ea@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 143
+trojan://a967a0bdb0a9aee1d9581130a2dcd19a@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 144
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 16
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&peer=107.174.218.92&security=tls#🇺🇸 USA | TROJAN | TCP • TLS 09
+trojan://41aabe3621c1a46115260b480fa08c47@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 145
+trojan://e8aaaf6f97db95a2faa5af0c1566385b@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 146
+trojan://493b3d1b5d6a298a32eea1935463dc4d@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 147
+trojan://396b684da7e944a8f439669e24e8afed@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 148
+trojan://21f23a6ab64758d06316c8184eb6344d@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 149
+trojan://ac312a46f833789e1e5c87222ec9949f@ja262.magiclampcloud.cn:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 150
+trojan://0255972f1b5cc33c6f87fbc561085684@tyy129.magiclampcloud.com:59443?allowInsecure=0&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 151
+trojan://UX82473651@87.121.33.113:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#🇦🇺 Australia | TROJAN | TCP • TLS 43
+trojan://1c8c770339adb746416981873a96c423@ja304.magiclampcloud.cn:59443?allowInsecure=1&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 152
+trojan://367473e73056a0192925e43298b88201@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 153
+trojan://48d435ae12ff0704baa7de0780d5dab5@ja304.magiclampcloud.cn:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 154
+trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 13
+trojan://367473e73056a0192925e43298b88201@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 155
+trojan://77c2c63b9b3081a8deab212050ba5472@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 156
+trojan://3252f608e796316fbbac3359542f70d9@tyy129.magiclampcloud.com:59443?type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 157
+trojan://ab2327f92ff95dd8f8ec190cb0528ee6@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 158
+trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls&sni=logical-kodiak.otter826.click&fp=chrome&type=tcp&headerType=none#🇯🇵 Japan | TROJAN | TCP • TLS 19
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS 36
+trojan://53e00b660ad5da37f677dafeee646c9b@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=ja304.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 159
+trojan://53d52598e15eda0daad99ec7d3461f06@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 160
+trojan://094a90dd5480ed7702597be34aeaacf7@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 161
+trojan://74577e02978f5758d19f276a502b24b5@tyy129.magiclampcloud.com:59443?allowInsecure=1&sni=tyy129.magiclampcloud.com&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 162
+trojan://254a0b7402009010a3740e084dff6b56@42.51.25.69:59443?allowInsecure=1&sni=ja262.magiclampcloud.cn&type=tcp#🏴 Dynamic | TROJAN | TCP • TLS 163
